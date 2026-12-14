@@ -1,0 +1,812 @@
+
+/* =====================================================
+   SMS BUILDERS — NEW HOMEPAGE
+   Brand: Charcoal | Black | Copper | Gold | Cream
+===================================================== */
+
+:root {
+    --home-charcoal: #242522;
+    --home-black: #151613;
+    --home-copper: #bd895f;
+    --home-gold: #d5a77e;
+    --home-cream: #f5f1e9;
+    --home-white: #ffffff;
+    --home-muted: #77766f;
+}
+
+/* =====================================================
+   1. HERO
+===================================================== */
+
+
+/* =========================
+   FULL-WIDTH HERO BACKGROUND
+========================= */
+
+.hero {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    padding: 120px 9%;
+    overflow: hidden;
+    background: #151613;
+}
+
+.hero-background {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.hero-background img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        90deg,
+        rgba(15, 16, 14, .88) 0%,
+        rgba(15, 16, 14, .65) 50%,
+        rgba(15, 16, 14, .25) 100%
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-side-label {
+    position: absolute;
+    z-index: 2;
+}
+
+.hero-caption {
+    position: relative;
+    z-index: 2;
+}
+
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(15, 16, 14, 0.94) 0%,
+        rgba(15, 16, 14, 0.76) 48%,
+        rgba(15, 16, 14, 0.25) 100%
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--home-copper);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    margin: 25px 0;
+    max-width: 900px;
+    color: var(--home-white);
+    font-size: clamp(45px, 6.5vw, 88px);
+    font-weight: 600;
+    line-height: 1.04;
+    letter-spacing: -4px;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--home-gold);
+}
+
+.hero-description {
+    max-width: 560px;
+    color: #dedbd5;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+}
+
+.hero-buttons .btn-primary,
+.home-why .btn-primary,
+.home-cta .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 17px 25px;
+    background: var(--home-copper);
+    color: var(--home-black);
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+    border: 1px solid var(--home-copper);
+    transition: all .3s ease;
+}
+
+.hero-buttons .btn-primary:hover,
+.home-why .btn-primary:hover,
+.home-cta .btn-primary:hover {
+    background: var(--home-gold);
+    border-color: var(--home-gold);
+    transform: translateY(-4px);
+}
+
+.hero-buttons .btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 17px 25px;
+    color: var(--home-white);
+    border: 1px solid rgba(255,255,255,.6);
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    transition: all .3s ease;
+}
+
+.hero-buttons .btn-outline:hover {
+    background: var(--home-white);
+    color: var(--home-black);
+}
+
+.hero-caption {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 85px;
+    color: #d5d0c7;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.hero-side-label {
+    position: absolute;
+    right: 35px;
+    top: 50%;
+    writing-mode: vertical-rl;
+    transform: translateY(-50%);
+    color: rgba(255,255,255,.55);
+    font-size: 10px;
+    letter-spacing: 5px;
+    z-index: 2;
+}
+
+
+/* =====================================================
+   2. INTRODUCTION
+===================================================== */
+
+.home-intro {
+    padding: 120px 9%;
+    background: var(--home-cream);
+}
+
+.intro-top {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 70px;
+}
+
+.intro-line {
+    height: 1px;
+    flex: 1;
+    background: #d7d0c5;
+}
+
+.intro-number {
+    color: var(--home-copper);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    align-items: center;
+}
+
+.intro-heading h2 {
+    max-width: 560px;
+    color: var(--home-charcoal);
+    font-size: clamp(38px, 4.8vw, 64px);
+    line-height: 1.13;
+    font-weight: 600;
+    letter-spacing: -3px;
+}
+
+.intro-heading h2 span {
+    display: block;
+    color: var(--home-copper);
+}
+
+.intro-content {
+    max-width: 540px;
+}
+
+.intro-content h3 {
+    color: var(--home-charcoal);
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.intro-content p {
+    color: var(--home-muted);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.home-intro .text-link,
+.home-section-heading .text-link {
+    display: inline-block;
+    color: #9b6846;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+    text-decoration: none;
+    border-bottom: 1px solid var(--home-copper);
+    padding-bottom: 7px;
+    transition: color .3s ease;
+}
+
+.home-intro .text-link:hover,
+.home-section-heading .text-link:hover {
+    color: var(--home-black);
+}
+
+
+/* =====================================================
+   3. SERVICES
+===================================================== */
+
+.home-services {
+    padding: 115px 9%;
+    background: var(--home-charcoal);
+    color: var(--home-white);
+}
+
+.home-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    margin-bottom: 55px;
+}
+
+.home-section-heading h2 {
+    color: var(--home-white);
+    font-size: clamp(35px, 4.5vw, 58px);
+    line-height: 1.15;
+    letter-spacing: -2.5px;
+    margin-top: 18px;
+}
+
+.home-section-heading h2 span {
+    color: var(--home-gold);
+}
+
+.home-section-heading .text-link {
+    color: var(--home-gold);
+    white-space: nowrap;
+}
+
+.home-services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.home-service-card {
+    position: relative;
+    min-height: 480px;
+    overflow: hidden;
+    background-color: #393a35;
+    background-size: cover;
+    background-position: center;
+    color: var(--home-white);
+}
+
+.home-service-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(0,0,0,.12),
+        rgba(0,0,0,.88)
+    );
+    transition: background .4s ease;
+}
+
+.home-service-card:hover::before {
+    background: linear-gradient(
+        to bottom,
+        rgba(0,0,0,.08),
+        rgba(0,0,0,.95)
+    );
+}
+
+.home-service-overlay {
+    position: relative;
+    z-index: 1;
+    min-height: 480px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.home-service-number {
+    align-self: flex-end;
+    color: var(--home-gold);
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.home-service-content .eyebrow {
+    color: var(--home-gold);
+    font-size: 10px;
+}
+
+.home-service-content h3 {
+    color: var(--home-white);
+    font-size: clamp(27px, 3vw, 38px);
+    line-height: 1.15;
+    margin: 12px 0;
+}
+
+.home-service-content p {
+    max-width: 450px;
+    color: #e0ded8;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.home-service-content a {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--home-gold);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+}
+
+.home-service-content a:hover {
+    color: var(--home-white);
+}
+
+
+/* =====================================================
+   4. PORTFOLIO
+===================================================== */
+
+.home-portfolio {
+    padding: 115px 9%;
+    background: var(--home-white);
+}
+
+.home-portfolio .home-section-heading h2 {
+    color: var(--home-charcoal);
+}
+
+.home-project-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.home-project {
+    min-width: 0;
+}
+
+.home-project-image {
+    position: relative;
+    min-height: 340px;
+    display: flex;
+    align-items: flex-end;
+    padding: 25px;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    transition: background-size .4s ease;
+}
+
+.home-project-large .home-project-image {
+    min-height: 450px;
+}
+
+.project-image-one {
+    background-image:
+        linear-gradient(to top, rgba(0,0,0,.5), transparent),
+        linear-gradient(135deg, #a89c8a, #625c50);
+}
+
+.project-image-two {
+    background-image:
+        linear-gradient(to top, rgba(0,0,0,.5), transparent),
+        linear-gradient(135deg, #b6ad9e, #77776d);
+}
+
+.home-project-image > span {
+    color: var(--home-white);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.home-project-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 0;
+    border-bottom: 1px solid #e6e2da;
+}
+
+.home-project-info h3 {
+    color: var(--home-charcoal);
+    font-size: 19px;
+    margin-bottom: 7px;
+}
+
+.home-project-info p {
+    color: var(--home-muted);
+    font-size: 12px;
+}
+
+.home-project-info > span {
+    color: var(--home-copper);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   5. WHY CHOOSE US
+===================================================== */
+
+.home-why {
+    padding: 120px 9%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    align-items: center;
+    background: var(--home-cream);
+}
+
+.home-why-content h2 {
+    max-width: 600px;
+    margin: 22px 0;
+    color: var(--home-charcoal);
+    font-size: clamp(38px, 4.5vw, 60px);
+    line-height: 1.12;
+    letter-spacing: -2.5px;
+}
+
+.home-why-content h2 span {
+    display: block;
+    color: var(--home-copper);
+}
+
+.home-why-content > p {
+    max-width: 480px;
+    color: var(--home-muted);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.home-why-details article {
+    display: flex;
+    gap: 25px;
+    padding: 28px 0;
+    border-bottom: 1px solid #dcd5ca;
+}
+
+.home-why-details article > span {
+    color: var(--home-copper);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.home-why-details h3 {
+    color: var(--home-charcoal);
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.home-why-details p {
+    color: var(--home-muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   6. FINAL CALL TO ACTION
+===================================================== */
+
+.home-cta {
+    padding: 115px 9%;
+    text-align: center;
+    background:
+        radial-gradient(
+            circle at 50% 0%,
+            rgba(189,137,95,.17),
+            transparent 55%
+        ),
+        var(--home-black);
+    color: var(--home-white);
+}
+
+.home-cta h2 {
+    max-width: 850px;
+    margin: 25px auto 20px;
+    color: var(--home-white);
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.12;
+    letter-spacing: -3px;
+}
+
+.home-cta h2 span {
+    display: block;
+    color: var(--home-gold);
+}
+
+.home-cta > p {
+    color: #c7c4bc;
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+
+/* =====================================================
+   7. RESPONSIVE DESIGN
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .hero {
+        min-height: 680px;
+        padding: 110px 7%;
+    }
+
+    .intro-grid,
+    .home-why {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .home-why {
+        padding: 90px 7%;
+    }
+
+    .home-intro,
+    .home-services,
+    .home-portfolio {
+        padding: 90px 7%;
+    }
+
+    .home-section-heading h2 {
+        font-size: 42px;
+    }
+
+    .hero-side-label {
+        display: none;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .hero {
+        min-height: 650px;
+        padding: 100px 7%;
+    }
+
+    .hero h1 {
+        font-size: clamp(42px, 11vw, 58px);
+        letter-spacing: -2px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-caption {
+        gap: 15px;
+        margin-top: 55px;
+        font-size: 8px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons a {
+        width: 100%;
+    }
+
+    .intro-top {
+        margin-bottom: 45px;
+    }
+
+    .intro-heading h2,
+    .home-why-content h2 {
+        font-size: 42px;
+        letter-spacing: -2px;
+    }
+
+    .home-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .home-section-heading h2 {
+        font-size: 38px;
+    }
+
+    .home-services-grid,
+    .home-project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-service-card,
+    .home-service-overlay {
+        min-height: 420px;
+    }
+
+    .home-project-large .home-project-image,
+    .home-project-image {
+        min-height: 320px;
+    }
+
+    .home-cta {
+        padding: 85px 7%;
+    }
+
+    .home-cta h2 {
+        font-size: 42px;
+        letter-spacing: -2px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero-caption {
+        flex-direction: column;
+    }
+
+    .intro-heading h2,
+    .home-why-content h2 {
+        font-size: 36px;
+    }
+}
+
+/* =====================================================
+   SMS BUILDERS — HOMEPAGE ANIMATIONS
+===================================================== */
+
+.home-reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity .8s ease,
+        transform .8s cubic-bezier(.2, .7, .2, 1);
+    transition-delay: var(--animation-delay, 0ms);
+}
+
+.home-reveal.home-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* HERO ENTRANCE */
+
+.hero-content {
+    animation: heroEntrance 1s ease both;
+}
+
+.hero-caption {
+    animation: heroEntrance 1.2s ease .3s both;
+}
+
+@keyframes heroEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* SERVICE CARD HOVER */
+
+.home-service-card {
+    transition:
+        transform .5s ease,
+        box-shadow .5s ease;
+}
+
+.home-service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .25);
+}
+
+/* PROJECT IMAGE EFFECT */
+
+.home-project-image {
+    transition: transform .6s ease;
+}
+
+.home-project:hover .home-project-image {
+    filter: brightness(1.08);
+}
+
+/* BUTTON ANIMATIONS */
+
+.hero-buttons a,
+.home-why .btn-primary,
+.home-cta .btn-primary {
+    transition: all .35s ease;
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .home-reveal,
+    .hero-content,
+    .hero-caption,
+    .home-service-card,
+    .home-project-image {
+        animation: none !important;
+        transition: none !important;
+        transform: none !important;
+        opacity: 1 !important;
+    }
+}
+
+
