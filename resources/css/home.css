@@ -810,3 +810,57 @@
 }
 
 
+
+
+.home-project-image {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+}
+
+.home-project-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.8s ease;
+}
+
+/* Image hover effect */
+.home-project:hover .home-project-image img {
+    transform: scale(1.06);
+}
+
+/* Dark image overlay */
+.home-project-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        to top,
+        rgb(0, 0, 0),
+        transparent 100%
+    );
+}
+
+/* Project label */
+.home-project-image > span {
+    position: absolute;
+    z-index: 2;
+    top: 25px;
+    left: 25px;
+    color: #fff;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    .home-project-image {
+        height: 300px;
+    }
+}

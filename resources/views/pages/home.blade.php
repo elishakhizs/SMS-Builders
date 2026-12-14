@@ -145,8 +145,17 @@
     </div>
 
     <div class="home-project-grid">
+
+        <!-- PROJECT 01 -->
         <article class="home-project home-project-large">
-            <div class="home-project-image project-image-one">
+
+            <div class="home-project-image">
+                <img
+                    src="{{ asset('images/services/lounge.jpeg') }}"
+                    alt="SMS Builders residential construction and interior design project"
+                    loading="lazy"
+                >
+
                 <span>PROJECT 01</span>
             </div>
 
@@ -157,10 +166,20 @@
                 </div>
                 <span>01</span>
             </div>
+
         </article>
 
+
+        <!-- PROJECT 02 -->
         <article class="home-project">
-            <div class="home-project-image project-image-two">
+
+            <div class="home-project-image">
+                <img
+                    src="{{ asset('images/services/saloon.jpeg') }}"
+                    alt="SMS Builders commercial construction and interior design project"
+                    loading="lazy"
+                >
+
                 <span>PROJECT 02</span>
             </div>
 
@@ -171,7 +190,9 @@
                 </div>
                 <span>02</span>
             </div>
+
         </article>
+
     </div>
 </section>
 

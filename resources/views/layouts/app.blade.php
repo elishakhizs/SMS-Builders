@@ -6,6 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>@yield('title', 'SMS Builders') | Construction & Interior Design</title>
+    <link rel="icon" type="image/x-icon" href="{{ asset('images/services/favicon.ico') }}">
+    <link rel="icon" type="image/png" href="{{ asset('images/services/favicon.png') }}">
+    <link rel="apple-touch-icon" href="{{ asset('images/services/favicon.png') }}">
 
     <meta name="description" content="SMS Builders - Construction and interior design for residential and commercial spaces.">
 
